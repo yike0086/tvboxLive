@@ -1,32 +1,6 @@
 {
   "spider": "",
   "wallpaper": "https://pic.rmb.bdstatic.com/bjh/1d0b0e0e0f6e3d4e2c4c1c1.jpg",
-  "lives": [
-    {
-      "name": "可用合集·m3u",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/live/all-ok.m3u",
-      "playerType": 0
-    },
-    {
-      "name": "可用合集·txt",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/live/all-ok.txt",
-      "playerType": 0
-    },
-    {
-      "name": "GNTV 全量",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/GNTV.m3u",
-      "playerType": 0
-    },
-    {
-      "name": "北京联通组播(需udpxy)",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/IPTV.m3u",
-      "playerType": 0
-    }
-  ],
   "sites": [
     {
       "name": "哔滴影视",
@@ -159,6 +133,32 @@
       "type": 3,
       "api": "csp_novipnoad",
       "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/novipnoad.js"
+    }
+  ],
+  "lives": [
+    {
+      "name": "可用合集·m3u(635台)",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/live/all-ok.m3u",
+      "playerType": 0
+    },
+    {
+      "name": "可用合集·txt",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/live/all-ok.txt",
+      "playerType": 0
+    },
+    {
+      "name": "GNTV 全量",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/GNTV.m3u",
+      "playerType": 0
+    },
+    {
+      "name": "北京联通组播(需udpxy)",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/IPTV.m3u",
+      "playerType": 0
     }
   ],
   "parses": [],
