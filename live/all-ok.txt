@@ -1,25 +1,25 @@
 央卫,#genre#
 CCTV-12,http://74.91.26.218:82/live/cctv12hd.m3u8
 CCTV-3,http://74.91.26.218:82/live/cctv3hd.m3u8
+CCTV-5+,http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-9,http://74.91.26.218:82/live/cctv9hd.m3u8
 CCTV+1,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 CCTV+2,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 CCTV1,webview://https://tv.cctv.com/live/cctv1/#webview://https://yangshipin.cn/tv/home?pid=600001859
-CCTV10,webview://https://yangshipin.cn/tv/home?pid=600001805#webview://https://tv.cctv.com/live/cctv10/
-CCTV11,webview://https://yangshipin.cn/tv/home?pid=600001806#webview://https://tv.cctv.com/live/cctv11/
+CCTV10,webview://https://tv.cctv.com/live/cctv10/#webview://https://yangshipin.cn/tv/home?pid=600001805
+CCTV11,webview://https://tv.cctv.com/live/cctv11/#webview://https://yangshipin.cn/tv/home?pid=600001806
 CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8#http://go.bkpcp.top/mg/cctv13
 CCTV14,webview://https://tv.cctv.com/live/cctvchild/#webview://https://yangshipin.cn/tv/home?pid=600001809
 CCTV15,webview://https://yangshipin.cn/tv/home?pid=600001815#webview://https://tv.cctv.com/live/cctv15/
-CCTV16,webview://https://yangshipin.cn/tv/home?pid=600098637#webview://https://tv.cctv.com/live/cctv16/
-CCTV17,webview://https://tv.cctv.com/live/cctv17/#webview://https://yangshipin.cn/tv/home?pid=600001810
+CCTV16,webview://https://tv.cctv.com/live/cctv16/#webview://https://yangshipin.cn/tv/home?pid=600098637
+CCTV17,webview://https://yangshipin.cn/tv/home?pid=600001810#webview://https://tv.cctv.com/live/cctv17/
 CCTV2,webview://https://tv.cctv.com/live/cctv2/#webview://https://yangshipin.cn/tv/home?pid=600001800
-CCTV4,webview://https://yangshipin.cn/tv/home?pid=600001814#webview://https://tv.cctv.com/live/cctv4/
-CCTV4K,webview://https://yangshipin.cn/tv/home?pid=600002264#webview://https://yangshipin.cn/tv/home?pid=600156816
+CCTV4,webview://https://tv.cctv.com/live/cctv4/#webview://https://yangshipin.cn/tv/home?pid=600001814
 CCTV5,webview://https://tv.cctv.com/live/cctv5/#webview://https://yangshipin.cn/tv/home?pid=600001818
-CCTV5+,webview://https://yangshipin.cn/tv/home?pid=600001817#webview://https://tv.cctv.com/live/cctv5plus/
 CCTV6,webview://https://yangshipin.cn/tv/home?pid=600108442
-CCTV7,webview://https://yangshipin.cn/tv/home?pid=600004092#webview://https://tv.cctv.com/live/cctv7/
-CCTV8,webview://https://yangshipin.cn/tv/home?pid=600001803#webview://https://tv.cctv.com/live/cctv8/
+CCTV7,webview://https://tv.cctv.com/live/cctv7/#webview://https://yangshipin.cn/tv/home?pid=600004092
+CCTV8,webview://https://tv.cctv.com/live/cctv8/#webview://https://yangshipin.cn/tv/home?pid=600001803
+CCTV8K,webview://https://yangshipin.cn/tv/home?pid=600156816#webview://https://yangshipin.cn/tv/home?pid=600002264
 CGTN阿语,https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8#https://0472.org/hls/cgtna.m3u8
 CGTN俄语,https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
 CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8#https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
@@ -32,16 +32,15 @@ CGTN英语,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8#http://english-
 北京卫视,webview://https://yangshipin.cn/tv/home?pid=600002309
 重庆卫视,webview://https://yangshipin.cn/tv/home?pid=600002531
 大湾区卫视,video://https://www.gdtv.cn/tvChannelDetail/51
-东方卫视,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8#https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8#http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 福建海峡卫视,https://m.italkbbtv.com/live/6a30f74820a80832dc74e2c7
 甘肃卫视,webview://https://yangshipin.cn/tv/home?pid=600190408
-广东卫视,webview://https://yangshipin.cn/tv/home?pid=600002485#video://https://www.gdtv.cn/tvChannelDetail/43
-广西卫视,webview://https://yangshipin.cn/tv/home?pid=600002509#webview://https://tv.gxtv.cn/channel/channelivePlay_e7a7ab7df9fe11e88bcfe41f13b60c62.html
-贵州卫视,webview://https://yangshipin.cn/tv/home?pid=600002490#video://https://www.gzstv.com/tv/ch01
+广东卫视,video://https://www.gdtv.cn/tvChannelDetail/43#webview://https://yangshipin.cn/tv/home?pid=600002485
+广西卫视,webview://https://tv.gxtv.cn/channel/channelivePlay_e7a7ab7df9fe11e88bcfe41f13b60c62.html#webview://https://yangshipin.cn/tv/home?pid=600002509
+贵州卫视,video://https://www.gzstv.com/tv/ch01#webview://https://yangshipin.cn/tv/home?pid=600002490
 海南卫视,webview://https://yangshipin.cn/tv/home?pid=600002506#video://http://tc.hnntv.cn/
-海峡卫视,video://https://www.fjtv.net/folder526/folder536/
-河北卫视,webview://https://yangshipin.cn/tv/home?pid=600002493#video://https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=0
+河北卫视,video://https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=0#webview://https://yangshipin.cn/tv/home?pid=600002493
 河南卫视,webview://https://yangshipin.cn/tv/home?pid=600002525
 黑龙江卫视,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 湖北卫视,webview://https://yangshipin.cn/tv/home?pid=600002508#video://https://news.hbtv.com.cn/app/tv/431
@@ -54,17 +53,17 @@ CGTN英语,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8#http://english-
 宁夏卫视,webview://https://yangshipin.cn/tv/home?pid=600190737
 青海卫视,webview://https://yangshipin.cn/tv/home?pid=600190406
 三沙卫视,video://https://www.hnntv.cn/live.html?playType=livePlay&channelId=5&referPage=home
-山东卫视,video://https://v.iqilu.com/live/sdtv/#webview://https://yangshipin.cn/tv/home?pid=600002513
+山东卫视,webview://https://yangshipin.cn/tv/home?pid=600002513#video://https://v.iqilu.com/live/sdtv/
 山西卫视,http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
 陕西卫视,webview://https://yangshipin.cn/tv/home?pid=600190400
-深圳卫视,webview://https://yangshipin.cn/tv/home?pid=600002481#video://https://www.sztv.com.cn/dianshi.shtml?id=7867
+深圳卫视,video://https://www.sztv.com.cn/dianshi.shtml?id=7867#webview://https://yangshipin.cn/tv/home?pid=600002481
 四川卫视,webview://https://yangshipin.cn/tv/home?pid=600002516
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8#https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 天津卫视,webview://https://yangshipin.cn/tv/home?pid=600152137
 西藏卫视,http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8#https://srs.iyb983.cn/video/CYS/index.m3u8
 云南卫视,webview://https://yangshipin.cn/tv/home?pid=600190402#video://https://www.yntv.cn/live.html
-浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8#http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+浙江卫视,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 
 港台频道,#genre#
 东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
@@ -130,6 +129,7 @@ WION,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 
 地方频道,#genre#
 兵团八师石河子新闻综合,http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
+亳州农村,http://zbbf2.ahbztv.com/live/418.m3u8?zanhd
 苍南新闻综合,https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 常熟民生,http://3gvod.zjgonline.com.cn:1935/live/_definst_/shehuishenghuo_app/chunklist.m3u8
@@ -142,6 +142,7 @@ WION,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 古县综合,https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
 广西国际,https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
 广元综合,https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
+广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3#http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
 哈尔滨都市咨询,http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild
 哈尔滨生活,http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
 哈尔滨新闻综合,http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
@@ -160,6 +161,7 @@ WION,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 嘉兴新闻综合,http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
 江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
 教科影院,http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
+津南一套,http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
 缙云综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
 经济生活,http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
 九台综合,http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
@@ -186,6 +188,7 @@ WION,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 平湖新闻综合,http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
 平泉综合,https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
 平遥新闻综合,https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd
+祁门综合,http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
 钱江都市,http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 清河经济综艺,https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
 庆元新闻综合,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
@@ -209,6 +212,8 @@ WION,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 汪清综合,http://stream5.jlntv.cn/wq/sd/live.m3u8
 旺苍新闻综合,http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8
 文成综合,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?
+文化旅游,https://live.0593tv.cn/live/d1znvar7tabf.m3u8
+文化影视,http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
 文旅纪录,https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
 文山州公共,http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8
 文山州新闻综合,http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8?zyund
@@ -239,9 +244,10 @@ WION,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 云霄综合,https://live.zzyxxw.com:2443/live/xwzh.m3u8
 长白朝语,http://hplayer1.juyun.tv:80/camera/11344136.m3u8
 长白山电视台,http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
-浙江国际,http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+浙江国际,http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 浙江留学,http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8
 浙江民生休闲,http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
+浙江钱江,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?#http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8
 浙江钱江都市,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 浙江遂昌,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 浙江新闻,http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
@@ -421,8 +427,7 @@ TonghuaTV,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b
 
 广东,#genre#
 广州南国都市,http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
-广州新闻,http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8#http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
-广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487#http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8#http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
+广州综合,http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8#https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&amp%3BtxSecret=7e4590b2320037d7ce49ce9eac2dd6c0#https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
 
 贵州,#genre#
 贵州大众生活,video://https://www.gzstv.com/tv/ch04
@@ -505,6 +510,9 @@ TonghuaTV,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b
 纪录片,video://https://www.gdtv.cn/tvChannelDetail/94
 嘉佳卡通,video://https://www.gdtv.cn/tvChannelDetail/66
 
+甘肃,#genre#
+嘉峪关综合,http://play.kankanlive.com/live/1720583434627241.m3u8
+
 四川,#genre#
 剑阁综合,https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8
 
@@ -564,7 +572,7 @@ TonghuaTV,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b
 兰州新闻综合,video://https://www.lzr.com.cn/folder25/folder26/
 
 四川,#genre#
-乐至,http://175.155.106.72:89/live1/live1.m3u8?zsicd;http://rmlive.lzxrmtzx.com/live1/live1.m3u8?zsicd#http://175.155.106.72:89/live1/live1.m3u8
+乐至,http://175.155.106.72:89/live1/live1.m3u8#http://175.155.106.72:89/live1/live1.m3u8?zsicd;http://rmlive.lzxrmtzx.com/live1/live1.m3u8?zsicd
 乐至综合,http://175.155.106.72:89/live1/live1.m3u8?zsicd
 
 河南,#genre#
@@ -591,7 +599,7 @@ TonghuaTV,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b
 四川,#genre#
 泸州,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
 泸州公共,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel102221/playlist.m3u8?zsicd#http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel102221/playlist.m3u8
-泸州科教,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8?zsicd#http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8#http://file.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8
+泸州科教,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8?zsicd#http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8
 泸州新闻综合,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8?zsicd
 
 河南,#genre#
@@ -603,7 +611,7 @@ TonghuaTV,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b
 
 江西,#genre#
 南昌文旅,video://https://www.nctv.net.cn/live?channel=2
-南昌新闻综合,video://https://www.nctv.net.cn/live#video://https://www.nctv.net.cn/live?channel=1
+南昌新闻综合,video://https://www.nctv.net.cn/live?channel=1#video://https://www.nctv.net.cn/live
 南昌资讯,video://https://www.nctv.net.cn/live?channel=3
 
 广东,#genre#
@@ -760,9 +768,6 @@ TonghuaTV,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b
 四川,#genre#
 西昌,http://xcfb.screx.com.cn:18085/hlsnew1/channel1.m3u8
 
-甘肃,#genre#
-西峰综合,https://play.kankanlive.com/live/1683944827526991.m3u8
-
 浙江,#genre#
 西湖明珠,video://https://tv.hoolo.tv/xhmz/
 
@@ -810,7 +815,7 @@ TonghuaTV,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b
 阳泉新闻综合,video://https://www.yqrtv.com/folder74/folder139?id=10
 
 四川,#genre#
-仪陇,https://live.yilongnews.com/live/ylzhpd.m3u8?auth_key=1741134122-0-0-fbf8d764c05b0a2547234f0f9f64e4b6#https://live.yilongnews.com/live/ylzhpd.m3u8
+仪陇,https://live.yilongnews.com/live/ylzhpd.m3u8#https://live.yilongnews.com/live/ylzhpd.m3u8?auth_key=1741134122-0-0-fbf8d764c05b0a2547234f0f9f64e4b6
 
 江西,#genre#
 宜春公共,video://http://h5-yc.newsyc.com/front-cloudlive-manage-h5/index.html?id=636127231831396352
@@ -835,6 +840,9 @@ TonghuaTV,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b
 张家港1,video://http://jrwx.zjgonline.com.cn/ysz_share/share/index_share.html?contentType=tvlive&channelId=1&mmsurl=http://mms.zjgonline.com.cn:8080/mms4.5&token=lgijnojhrspoywsk
 张家港2,video://http://jrwx.zjgonline.com.cn/ysz_share/share/index_share.html?contentType=tvlive&channelId=2&mmsurl=http://mms.zjgonline.com.cn:8080/mms4.5&token=lgijnojhrspoywsk
 
+甘肃,#genre#
+张掖新闻综合,https://play.kankanlive.com/live/1720583434627241.m3u8
+
 湖南,#genre#
 长沙新闻,video://https://live.mgtv.com/?channelId=269
 长沙政法,video://https://live.mgtv.com/?channelId=254
@@ -843,18 +851,17 @@ TonghuaTV,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b
 肇庆综合,video://https://zqh5.xjrb.com/h5/nfzmy-television-and-radio/
 
 浙江,#genre#
-浙江公共新闻,http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+浙江公共新闻,http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
 浙江好易购,video://https://www.cztv.com/liveTV/111
 浙江教科,http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 浙江教科影视,http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
 浙江教育,http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
-浙江经济,http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?
-浙江经济生活,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+浙江经济,http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+浙江经济生活,http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 浙江经视,http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
 浙江民生,https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
-浙江钱江,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?#http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8#http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
-浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?#https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
-浙江数码时代,http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed
+浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?#http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+浙江数码时代,http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed#http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
 浙江休闲台,http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
 浙江之江纪录,video://https://www.cztv.com/liveTV/112
 
