@@ -4,9 +4,9 @@
 
 ## 配置地址
 
-- 仅直播：`https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/tvbox.json`
-- 直播 + 点播：`https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/tvbox-full.json`
-- 直接当直播源加：`https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/live/all-ok.m3u`（或 `live/all-ok.txt`）
+- 仅直播：`https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@live/tvbox.json`
+- 直播 + 点播：`https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@live/tvbox-full.json`
+- 直接当直播源加：`https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@live/live/all-ok.m3u`（或 `live/all-ok.txt`）
 
 ## 本次结果
 

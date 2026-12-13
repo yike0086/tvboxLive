@@ -139,25 +139,25 @@
     {
       "name": "可用合集·m3u",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/live/all-ok.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@live/live/all-ok.m3u",
       "playerType": 0
     },
     {
       "name": "可用合集·txt",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/live/all-ok.txt",
+      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@live/live/all-ok.txt",
       "playerType": 0
     },
     {
       "name": "GNTV 全量",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/GNTV.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@live/GNTV.m3u",
       "playerType": 0
     },
     {
       "name": "北京联通组播(需udpxy)",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@main/IPTV.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/yike0086/tvboxLive@live/IPTV.m3u",
       "playerType": 0
     }
   ],
